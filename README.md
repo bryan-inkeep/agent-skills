@@ -28,6 +28,12 @@ A comprehensive index of Neon Serverless Postgres documentation and best practic
 
 Choose and create the right Neon branch type for migration testing and isolated development workflows, including schema-only branches for sensitive data and reset-from-parent workflows to quickly realign child branches.
 
+### Neon Auth
+
+[skills/neon-auth](skills/neon-auth/SKILL.md)
+
+Provision and configure Neon Auth for an app so users can sign in with email/password or OAuth without standing up a separate auth service. Covers trusted origins, OAuth providers, the email provider, and wiring the Neon JS SDK into a Next.js or React project.
+
 ### Claimable Postgres
 
 [skills/claimable-postgres](skills/claimable-postgres/SKILL.md)
